@@ -1,0 +1,13 @@
+{
+  "spec": "RequiredChecks.tla",
+  "invariant": "GreenOnlyOnCurrentPass",
+  "note": "The ok cases report the same distinct state counts as the reference search in py/conformance.py and everystate 0.4.0. The violated cases stop at the first counterexample, whose length is 4 actions in every checker that runs them.",
+  "cases": [
+    {"config": "cfg/C1H3B0R4X0-correct.cfg", "green": "correct", "result": "ok", "distinct": 4756},
+    {"config": "cfg/C1H3B0R4X0-stale.cfg", "green": "stale", "result": "violated", "trace_actions": 4},
+    {"config": "cfg/C1H2B1R3X1-baseblind.cfg", "green": "baseblind", "result": "violated", "trace_actions": 4},
+    {"config": "cfg/C1H2B0R3X1-latest.cfg", "green": "latest", "result": "violated", "trace_actions": 4},
+    {"config": "cfg/C2H1B1R2X1-correct.cfg", "green": "correct", "result": "ok", "distinct": 15965},
+    {"config": "cfg/C2H2B1R3X1-correct.cfg", "green": "correct", "result": "ok", "distinct": 3752047}
+  ]
+}
